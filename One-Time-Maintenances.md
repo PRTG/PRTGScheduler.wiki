@@ -1,4 +1,4 @@
-This maintenance window type can either span across two days or two dates, depending on the setup. Spanning across multiple dates is simply achieved by adding the end date to the definition. If the end time of the definition is smaller than the start time, it will leak into the next day until it ends, see examples for a better explanation of it.
+This maintenance window type can either span across two days or two dates, depending on the setup. Spanning across multiple dates is simply achieved by adding the end date to the definition. If the end time of the definition is smaller than the start time, it will leak into the next day until it ends, see examples for a better explanation of it. While you can set them up within PRTG, only this way they'll show up in the maintenance report. 
 
 ## Basic Syntax
 `maintenance[<[timezone]>|<start date>|[<end date>]|start|end|<[description]>]`
