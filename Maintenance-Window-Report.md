@@ -1,4 +1,4 @@
-The PRTG Scheduler will automatically add a new menu entry **Maintenance Windows** to Reports | Configuration Reports. It will contain a list of every maintenance window configured including the next installment of the definition. The dates and times are automatically converted to the time zone of the browser, i.e. they should match the user's actual PRTG timezone.
+The PRTG Scheduler will automatically add a new menu entry **Maintenance Windows** <br />to Reports | Configuration Reports. It will contain a list of every maintenance window configured including the next installment of the definition. The dates and times are automatically converted to the time zone of the browser, i.e. they should match the user's actual PRTG timezone.
 The report will be divided into Sensors, Devices, and Groups.
 
 A typical report will look like this: 
