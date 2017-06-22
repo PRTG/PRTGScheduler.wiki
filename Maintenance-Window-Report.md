@@ -72,4 +72,4 @@ When hovering over reccurence descriptions, it will also show the readable versi
 
 ![Readable RRule in a report](https://github.com/PaesslerAG/PRTGScheduler/raw/master/screens/rrule_readable_config_report.png)
 
-The reports will also be translated according to the language setting.![]
+The reports will also be translated according to the language setting.
