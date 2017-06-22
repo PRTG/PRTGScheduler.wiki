@@ -24,3 +24,29 @@ Values in brackets are optional, the rest needs to be there.
 
 ##### Translates into
 > Every 3 days at 23h at minute 0, starting from 6/9/17, 11:00 PM
+***
+#### Definition
+`maintenance[weekly-2-20/06/2017|mo,tu,we,th,fr|all|all|20:00|22:00|Maintenance Window]`
+
+<table><tbody><tr><th>Recurrence</th><th>Weekdays</th><th>Dates</th><th>Months</th><th>Start</th><th>End</th><th>Description</th></tr>
+<tr><td>weekly-2-20/06/2017</td><td>mo,tu,we,th,fr</td><td>all</td><td>all</td><td>20:00</td><td>22:00</td><td>Maintenance Window</td></tr>
+</tbody></table>
+
+##### Translates into
+> Every other week on Monday, Tuesday, Wednesday, Thursday and Friday at 20h at minute 0, starting from 6/20/17, 8:00 PM
+***
+#### Definition
+`maintenance[monthly-1-20/06/2017|1mo,2tu,-1fr|all|all|20:00|22:00|New Window]`
+
+<table><tbody><tr><th>Recurrence</th><th>Weekdays</th><th>Dates</th><th>Months</th><th>Start</th><th>End</th><th>Description</th></tr>
+<tr><td>monthly-1-20/06/2017</td><td>1mo,2tu,-1fr</td><td>all</td><td>all</td><td>20:00</td><td>22:00</td><td>Maintenance Window</td></tr>
+</tbody></table>
+
+##### Translates into
+> Monthly on the first Monday, the second Tuesday, and the last Friday of the month at 20h at minute 0, starting from 6/20/17, 8:00 PM
+
+## Remarks
+- You'll need to configure a start date, otherwise the repetition rule won't be accurate
+- nᵗʰ day of the week configurations only work with the **monthly** frequency
+- yearly can also be used, but has not been tested
+
