@@ -2,16 +2,16 @@ The PRTG Scheduler will automatically add a new menu entry **Maintenance Windows
 The report will be divided into Sensors, Devices, and Groups.
 
 A typical report will look like this: 
-
+***
 ## Sensors
 <table class="table hoverable" style="width: auto;">
 <thead>
 <tr>
-<th>Object ID</th><th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
+<th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
 </thead>
 <tbody>
 <tr>
-<td valign="top" rowspan="7"><a href="sensor.htm?id=19197">19197</a></td><td valign="top" rowspan="7"><a href="sensor.htm?id=19197">PRTG Object</a><br><a href="/device.htm?id=40">Localhost</a></td><td valign="top" rowspan="7"><a href="">Local Probe</a></td><td valign="top" rowspan="7"><a href="">Local Probe</a></td><td valign="top" colspan="3">Reinstallation</td><td valign="top" data-timestamp="1506772800" class="timestamp">30.9.2017, 14:00</td><td valign="top" data-timestamp="1506778200" class="timestamp">30.9.2017, 15:30</td><td valign="top">1 Hour(s), 30 Minute(s)</td></tr>
+<td valign="top" rowspan="7"><a href="sensor.htm?id=19197">PRTG Object</a><br><a href="/device.htm?id=40">Localhost</a></td><td valign="top" rowspan="7"><a href="">Local Probe</a></td><td valign="top" rowspan="7"><a href="">Local Probe</a></td><td valign="top" colspan="3">Reinstallation</td><td valign="top" data-timestamp="1506772800" class="timestamp">30.9.2017, 14:00</td><td valign="top" data-timestamp="1506778200" class="timestamp">30.9.2017, 15:30</td><td valign="top">1 Hour(s), 30 Minute(s)</td></tr>
 <tr>
 <td colspan="3"><b>Description</b></td><td><b>Next Start</b></td><td><b>Next End</b></td><td><b>Duration</b></td></tr>
 <tr>
@@ -31,17 +31,17 @@ A typical report will look like this:
 <table class="table hoverable" style="width: auto;">
 <thead>
 <tr>
-<th>Object ID</th><th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
+<th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
 </thead>
 <tbody>
 <tr>
-<td valign="top" rowspan="3"><a href="device.htm?id=40">40</a></td><td valign="top" rowspan="3"><a href="device.htm?id=40">Localhost</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" colspan="3">Maintenance Window</td><td valign="top" data-timestamp="1498068000" class="timestamp">21.6.2017, 20:00</td><td valign="top" data-timestamp="1498075200" class="timestamp">21.6.2017, 22:00</td><td valign="top">2 Hour(s)</td></tr>
+<td valign="top" rowspan="3"><a href="device.htm?id=40">Localhost</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" colspan="3">Maintenance Window</td><td valign="top" data-timestamp="1498068000" class="timestamp">21.6.2017, 20:00</td><td valign="top" data-timestamp="1498075200" class="timestamp">21.6.2017, 22:00</td><td valign="top">2 Hour(s)</td></tr>
 <tr>
 <td colspan="3"><b>Description</b></td><td><b>Next Start</b></td><td><b>Next End</b></td><td><b>Duration</b></td></tr>
 <tr>
 <td title="Monthly on the first Monday, the second Tuesday, the third Wednesday, the penultimate Thursday and the last Friday of the month at 20h at minute 0, starting from 6/20/17, 8:00 PM, forever" colspan="3"><span class="label label-default">[Europe/Berlin]</span> <span class="label label-default">[Recurring]</span> Maintenance Window<br></td><td data-timestamp="1498068000" class="timestamp">21.6.2017, 20:00</td><td data-timestamp="1498075200" class="timestamp">21.6.2017, 22:00</td><td>2 Hour(s)</td></tr>
 <tr>
-<td valign="top" rowspan="3"><a href="device.htm?id=19195">19195</a></td><td valign="top" rowspan="3"><a href="device.htm?id=19195">Device</a></td><td valign="top" rowspan="3"><a href="">Testgruppe</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" colspan="3">Tape Changes</td><td valign="top" data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td valign="top" data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td valign="top">30 Minute(s)</td></tr>
+<td valign="top" rowspan="3"><a href="device.htm?id=19195">Device</a></td><td valign="top" rowspan="3"><a href="">Testgruppe</a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" colspan="3">Tape Changes</td><td valign="top" data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td valign="top" data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td valign="top">30 Minute(s)</td></tr>
 <tr>
 <td colspan="3"><b>Description</b></td><td><b>Next Start</b></td><td><b>Next End</b></td><td><b>Duration</b></td></tr>
 <tr>
@@ -53,14 +53,17 @@ A typical report will look like this:
 <table class="table hoverable" style="width: auto;">
 <thead>
 <tr>
-<th>Object ID</th><th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
+<th>Name</th><th>Group</th><th>Probe</th><th valign="top" width="400px" colspan="3">Next Maintenance</th><th width="150">Next Start</th><th>Next End</th><th>Duration</th></tr>
 </thead>
 <tbody>
 <tr>
-<td valign="top" rowspan="3"><a href="group.htm?id=19194">19194</a></td><td valign="top" rowspan="3"><a href="group.htm?id=19194">Testgruppe</a></td><td valign="top" rowspan="3"><a href=""></a></td><td valign="top" rowspan="3"><a href="">Local Probe</a></td><td valign="top" colspan="3">Moving to new rack</td><td valign="top" data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td valign="top" data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td valign="top">30 Minute(s)</td></tr>
+<td valign="top" rowspan="3"><a href="group.htm?id=19194">Testgruppe</a></td><td valign="top" rowspan="3"><a href=""></a></td><td valign="top" rowspan="3"><a href=""><sub>Local Probe</sub></a></td><td valign="top" colspan="3">Moving to new rack</td><td valign="top" data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td valign="top" data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td valign="top">30 Minute(s)</td></tr>
 <tr>
 <td colspan="3"><b>Description</b></td><td><b>Next Start</b></td><td><b>Next End</b></td><td><b>Duration</b></td></tr>
 <tr>
 <td title="Every 2 months at 23h at minute 0, starting from 6/9/17, 11:00 PM, forever" colspan="3"><span class="label label-default">[Asia/Tokyo]</span> <span class="label label-default">[<help="Hello">Recurring</help>]</span> Moving to new rack<br></td><td data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td>30 Minute(s)</td></tr>
 </tbody>
 </table>
+***
+Note that the actual report also includes the object ID - it has just been removed from the above for better readability.
+The reports will also be translated according to the language setting.
