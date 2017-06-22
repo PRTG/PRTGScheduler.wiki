@@ -19,7 +19,9 @@ If you modified the PHP installation path, please open the script and modify the
    6. **prtg_passhash** the passhash of the prtgscheduler user
    7. **default_timezone** Set it to a timezone of your preference, use the IANA format.
    8. **weekstart** Defines when the working week starts. Can be MO, TU, WE, TH, FR, SA, or SU
-   9. **preferred_language** Defines the language of report and sensor channel / messages. Can be en, de, fr, es, it, ne, or jap
+   9. **preferred_language** Defines the language of report and sensor channel / messages. Can be en, de, fr, es, it, ne, 
+or jap
+  10. **on_demand_threshold** Only set maintenance windows if they're closer than this (in minutes).
 # Remarks
 - PowerShell scripts must work as EXE/Script Sensors in PRTG
 - PRTG server must be able to access https://ajax.googleapis.com/ for jQuery
