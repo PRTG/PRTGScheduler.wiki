@@ -7,6 +7,8 @@ Of course, one object can have multiple maintenance windows. It will look like t
 
 ## Disabling a maintenance window
 In order to pause a maintenance window, simply add a **#** to the opening bracket: 
+
 > maintenance[#weekly-2-9/06/2017|mo,tu,we,su|all|all|23:00|23:30|SLA Window]
+
 In the next run, PRTG Scheduler will check if the maintenance has already been set and if so, it will remove it. 
 This is done by identifying the maintenance string via its MD5 hash, which will be added to the PRTG Scheduler's comments upon setting the maintenance. Disabled maintenance windows will also be marked as such in the report. 
