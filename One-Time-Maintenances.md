@@ -14,3 +14,34 @@ Values in brackets are optional, the rest needs to be there.
 <tr><th>description</th><td>A description of the maintenance window. It will show up in the report and help to keep track of them</td></tr>
 </tbody></table>
 
+## Example Definitions
+#### Definition
+`maintenance[20/06/2017|20:00|22:00|Maintenance Window]`
+
+<table><tbody><tr><th>Start Date</th><th>Start</th><th>End</th><th>Description</th></tr>
+<tr><td>20/06/2017</td><td>20:00</td><td>22:00</td><td>Maintenance Window</td></tr>
+</tbody></table>
+
+#### Translates into
+> On the 20th of June 2017, from 8pm to 10pm
+***
+#### Definition
+`maintenance[20/06/2017|20:00|1:30|Maintenance Window]`
+
+<table><tbody><tr><th>Start Date</th><th>End Date</th><th>Start</th><th>End</th><th>Description</th></tr>
+<tr><td>20/06/2017</td><td>23/06/2017</td><td>20:00</td><td>1:30</td><td>Maintenance Window</td></tr>
+</tbody></table>
+
+#### Translates into
+> From June 20th, 8pm to June 21st, 1:30am
+***
+#### Definition
+`maintenance[20/06/2017|23/06/2017|20:00|1:30|Maintenance Window]`
+
+<table><tbody><tr><th>Start Date</th><th>End Date</th><th>Start</th><th>End</th><th>Description</th></tr>
+<tr><td>20/06/2017</td><td>23/06/2017</td><td>20:00</td><td>1:30</td><td>Maintenance Window</td></tr>
+</tbody></table>
+
+#### Translates into
+> From June 20th, 8pm to June 23rd, 1:30am
+***
