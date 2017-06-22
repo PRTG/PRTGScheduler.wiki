@@ -64,6 +64,8 @@ A typical report will look like this:
 <td title="Every 2 months at 23h at minute 0, starting from 6/9/17, 11:00 PM, forever" colspan="3"><span class="label label-default">[Asia/Tokyo]</span> <span class="label label-default">[<help="Hello">Recurring</help>]</span> Moving to new rack<br></td><td data-timestamp="1502287200" class="timestamp">9.8.2017, 16:00</td><td data-timestamp="1502289000" class="timestamp">9.8.2017, 16:30</td><td>30 Minute(s)</td></tr>
 </tbody>
 </table>
+
 ***
+
 Note that the actual report also includes the object ID - it has just been removed from the above for better readability.
 The reports will also be translated according to the language setting.
