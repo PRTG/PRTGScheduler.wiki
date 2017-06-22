@@ -68,4 +68,8 @@ A typical report will look like this:
 ***
 
 Note that the actual report also includes the object ID - it has just been removed from the above for better readability.
-The reports will also be translated according to the language setting.
+When hovering over reccurence descriptions, it will also show the readable version of the RRule:
+
+![Readable RRule in a report](https://github.com/PaesslerAG/PRTGScheduler/raw/master/screens/rrule_readable_config_report.png)
+
+The reports will also be translated according to the language setting.![]
