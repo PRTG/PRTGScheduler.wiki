@@ -5,6 +5,6 @@ With PRTG Scheduler, you can configure customized maintenance windows for every 
 * Every maintenance can have its own timezone or use the default one
 * Report of currently configured and upcoming maintenances including their start/end date
 and duration, accessible via Reports | Configuration Reports | Maintenance Windows
-*Maintenance Windows can be disabled by outcommenting them
+* Maintenance Windows can be disabled by outcommenting them
 * Support for seven languages (English, German, Spanish, French, Italian, Japanese, Dutch)
 in the report / sensor channels. New languages can be added easily.
